@@ -1,0 +1,149 @@
+{
+  "pago": {
+    "banco": "Banco Azteca",
+    "numero": "4027 6658 5337 2523",
+    "beneficiario": "Cristina Guadalupe Ruedas"
+  },
+  "categorias": [
+    {
+      "nombre": "Pasteles",
+      "imagen": "pasteles.webp",
+      "nota": "Precios por kilo. Decoración, impresión, flores o dibujo se cobran aparte.",
+      "productos": [
+        [
+          "Tradicionales",
+          "Durazno, fresa, nuez, cajeta, zarzamora, piña, mango",
+          220
+        ],
+        [
+          "Especiales",
+          "Mazapán, Bon o Bon, Oreo, Nutella",
+          240
+        ],
+        [
+          "Combinados",
+          "Nutella con fresa, nuez, durazno o queso Philadelphia; queso Philadelphia con mango, durazno, fresa o zarzamora",
+          260
+        ],
+        [
+          "Selección",
+          "Imposible, kiwi con queso, frutos rojos, maracuyá con mango, mil hojas",
+          280
+        ],
+        [
+          "Premium",
+          "Kinder Sorpresa, Kinder Délice, Ferrero, Conejos Turín, zanahoria, beso de ángel, queso cottage",
+          300
+        ],
+        [
+          "Fondant",
+          "",
+          300
+        ],
+        [
+          "Oblea",
+          "",
+          150
+        ]
+      ]
+    },
+    {
+      "nombre": "Gelatinas",
+      "imagen": "gelatinas.webp",
+      "nota": "Tamaño por litros o porciones.",
+      "productos": [
+        [
+          "Agua",
+          "Limón, piña, uva, fresa, naranja",
+          null
+        ],
+        [
+          "Queso",
+          "Mango, fresa, mora azul, zarzamora",
+          null
+        ],
+        [
+          "Leche",
+          "Mazapán, Gansito, rompope, tres leches, café, nuez, coco, cajeta",
+          null
+        ],
+        [
+          "Frutales",
+          "Fresa, uva, zarzamora, durazno, nuez",
+          null
+        ],
+        [
+          "Mosaico",
+          "Cubos de diferentes sabores con crema",
+          null
+        ]
+      ]
+    },
+    {
+      "nombre": "Pays y flanes",
+      "imagen": "postres.webp",
+      "nota": "Pay disponible también por kilos.",
+      "productos": [
+        [
+          "Pay de queso",
+          "Fresa, zarzamora o combinado",
+          230
+        ],
+        [
+          "Flan napolitano",
+          "Decorado con fresa, durazno, zarzamora, etc.",
+          400
+        ]
+      ]
+    },
+    {
+      "nombre": "Cupcakes",
+      "imagen": "cupcakes.webp",
+      "nota": "Decoración especial con costo extra.",
+      "productos": [
+        [
+          "Tradicional",
+          "",
+          25
+        ],
+        [
+          "Rellenos",
+          "Piña, fresa, cajeta, mango, Nutella, zarzamora, crema pastelera",
+          35
+        ]
+      ]
+    },
+    {
+      "nombre": "Bebidas",
+      "imagen": "bebidas.webp",
+      "nota": "Soda italiana: más de un sabor, $10 extra.",
+      "productos": [
+        [
+          "Frappé",
+          "Capuchino, cajeta, fresa",
+          55
+        ],
+        [
+          "Frappé especial",
+          "Oreo, chocolate, moka",
+          60
+        ],
+        [
+          "Frappé premium",
+          "Kinder Délice, frutos rojos, mazapán, Nutella, matcha, taro",
+          65
+        ],
+        [
+          "Soda italiana",
+          "Manzana verde, frutos rojos, blueberry, maracuyá, lychee, mango, sandía, fresa, piña, kiwi",
+          60
+        ],
+        [
+          "Malteadas",
+          "Chocolate, vainilla, durazno, cajeta, fresa",
+          65
+        ]
+      ]
+    }
+  ]
+}

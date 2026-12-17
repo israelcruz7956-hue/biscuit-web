@@ -1,0 +1,5 @@
+BISCUIT WEB v1.0
+Extraer ZIP y subir todos los archivos a la raíz de main. No subir el ZIP como único archivo.
+Menú: menu.html; transferencias: pay.html; edición: admin.html.
+En admin editar, copiar JSON, abrir editor GitHub, reemplazar datos.json y confirmar Commit changes. Solo cuentas autorizadas pueden publicar. No se guardan credenciales.
+Verificar precios y datos bancarios antes de difundir. El repositorio y los datos publicados son públicos. No contiene QR bancario sin verificar. Generar QR de las URL públicas después de probar.
